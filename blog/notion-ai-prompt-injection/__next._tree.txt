@@ -1,0 +1,7 @@
+:HL["/_next/static/chunks/63d9f897b19926f0.css","style"]
+:HL["/_next/static/media/b8b552e8609c5636-s.p.25aba60b.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/images/blog/notion-ai-prompt-injection.png","image"]
+:HL["https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ3JwZGcwZ2d1b20yOXU3bmRmYmY1dDR3OHRtaXJmNW9kdXhnbG9iayZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/rKBXZ6XsYnYLaKth5G/giphy.gif","image"]
+:HL["/images/blog/notion-ai-prompt-injection-img-1.png","image"]
+:HL["https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExdDNkNDRiYnlsMGIwdmo0dHE5MHNwZGZib3psb3dkOWFpb2pvenpkdyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/IjkhWvkmN32mAsKKa6/giphy.gif","image"]
+0:{"buildId":"vaQg6deYGl4iVkx8FEk20","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"blog","paramType":null,"paramKey":"blog","hasRuntimePrefetch":false,"slots":{"children":{"name":"slug","paramType":"d","paramKey":"notion-ai-prompt-injection","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
